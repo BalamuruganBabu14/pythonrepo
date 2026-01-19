@@ -8,7 +8,7 @@ while True:
 stripped_strings = [string.replace(" ", "") for string in strings]
 print("Strings without whitespace:", stripped_strings)
 
-
+# addedcomments
 
 
 
